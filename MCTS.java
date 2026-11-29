@@ -39,10 +39,9 @@ public class MCTS {
 
         int prevPlayer;
         if (player == 1) {
-            prevPlayer = 2;
+        prevPlayer = 2;
         } else {
-            prevPlayer = 1;
-        }
+         prevPlayer = 1; }
 
         Node root = new Node(game.board, -1, prevPlayer, null);
 
@@ -51,7 +50,7 @@ public class MCTS {
 
             // 1. Selection
             while (node.untriedMoves.isEmpty() && !node.children.isEmpty()) {
-                node = selectBestChild(node);
+                     node = selectBestChild(node);
             }
 
             // 2. Expansion
@@ -61,10 +60,9 @@ public class MCTS {
 
                 int nextPlayer;
                 if (node.player == 1) {
-                    nextPlayer = 2;
+                nextPlayer = 2;
                 } else {
-                    nextPlayer = 1;
-                }
+                 nextPlayer = 1; }
 
                 int[][] newBoard = copyBoard(node.board);
                 makeMove(newBoard, move, nextPlayer);
@@ -172,12 +170,11 @@ public class MCTS {
             if (board[row][col] == 0) {
                 board[row][col] = player;
                 break;
-            }
-        }
+            } }
     }
 
     private boolean isTerminal(int[][] board) {
-        return checkWinner(board,1) || checkWinner(board, 2) || getValidMoves(board).isEmpty();
+    return checkWinner(board,1) || checkWinner(board, 2) || getValidMoves(board).isEmpty();
     }
 
     private boolean checkWinner(int[][] board, int player) {
@@ -185,10 +182,9 @@ public class MCTS {
         for (int row = 0; row < 6; row++) {
             for (int col = 0; col < 4; col++) {
                 if (board[row][col] == player && board[row][col + 1] == player &&
-                    board[row][col + 2] == player && board[row][col + 3] == player) {
-                    return true;
-                }
-            }
+                board[row][col + 2] == player && board[row][col + 3] == player) {
+                return true;
+                } }
         }
 
         // Vertical
