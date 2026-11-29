@@ -34,8 +34,7 @@ public class MCTS {
 
     public int chooseMove(ConnectFourGame game, int player) {
         if (game.checkWinner(1) || game.checkWinner(2) || game.isDraw()) {
-            return -1;
-        }
+        return -1; }
 
         int prevPlayer;
         if (player == 1) {
@@ -170,7 +169,8 @@ public class MCTS {
             if (board[row][col] == 0) {
                 board[row][col] = player;
                 break;
-            } }
+            } 
+        }
     }
 
     private boolean isTerminal(int[][] board) {
@@ -184,7 +184,8 @@ public class MCTS {
                 if (board[row][col] == player && board[row][col + 1] == player &&
                 board[row][col + 2] == player && board[row][col + 3] == player) {
                 return true;
-                } }
+                } 
+            }
         }
 
         // Vertical
@@ -200,22 +201,19 @@ public class MCTS {
         // Diagonal down-right
         for (int row = 0; row < 3; row++) {
             for (int col = 0; col < 4; col++) {
-                if (board[row][col] == player && board[row + 1][col + 1] == player &&
-                    board[row + 2][col + 2] == player && board[row + 3][col + 3] == player) {
+                if (board[row][col] == player && board[row + 1][col + 1] == player && board[row + 2][col + 2] == player && board[row + 3][col + 3] == player) {
                     return true;
-                }
-            }
+                } }
         }
 
         // Diagonal up-right
         for (int row = 3; row < 6; row++) {
-            for (int col = 0; col < 4; col++) {
-                if (board[row][col] == player && board[row - 1][col + 1] == player &&
-                    board[row - 2][col + 2] == player && board[row - 3][col + 3] == player) {
+         for (int col = 0; col < 4; col++) {
+              if (board[row][col] == player && board[row - 1][col + 1] == player && board[row - 2][col + 2] == player && board[row - 3][col + 3] == player) {
                     return true;
-                }
-            }
-        }
+                }    
+         }   
+    }
 
         return false;
     }
