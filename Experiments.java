@@ -121,7 +121,6 @@ public class Experiments {
         // Create two MCTS AI agents
         MCTS maxAI = new MCTS(maxSimulations);
         MCTS minAI = new MCTS(minSimulations);
-
         int currentPlayer = 1;
 
         // Total decision time for each agent
@@ -131,20 +130,18 @@ public class Experiments {
         // Number of moves for each agent
         int maxMoves = 0;
         int minMoves = 0;
-
         long startTime = System.nanoTime();
 
         // Game loop
         while (!game.checkWinner(1) && !game.checkWinner(2) && !game.isDraw()) {
-
             int bestColumn;
             long moveStartTime = System.nanoTime();
 
             // Select a column
             if (currentPlayer == 1) {
-                bestColumn = maxAI.chooseMove(game, 1);
+             bestColumn = maxAI.chooseMove(game, 1);
             } else {
-                bestColumn = minAI.chooseMove(game, 2);
+            bestColumn = minAI.chooseMove(game, 2);
             }
 
             // Calculate decision time
@@ -156,7 +153,6 @@ public class Experiments {
                 System.out.println("Error: Invalid move");
                 return;
             }
-
             game.makeMove(bestColumn, currentPlayer);
 
             // Update the time and move count for each player
@@ -169,11 +165,9 @@ public class Experiments {
             }
 
             // Display the move and board
-            System.out.println("Move " + (maxMoves + minMoves)
-                    + ": Player " + currentPlayer
-                    + " selected column " + bestColumn);
-
-            game.displayBoard();
+            System.out.println("Move " + (maxMoves + minMoves) + ": Player " + currentPlayer
+             + " selected column " + bestColumn);
+             game.displayBoard();
 
             // Switch players
             if (currentPlayer == 1) {
@@ -189,9 +183,8 @@ public class Experiments {
 
         // Determine the winner
         String result;
-
         if (game.checkWinner(1)) {
-            result = "MAX wins (" + maxSimulations + " simulations)";
+        result = "MAX wins (" + maxSimulations + " simulations)";
         } else if (game.checkWinner(2)) {
             result = "MIN wins (" + minSimulations + " simulations)";
         } else {
@@ -201,11 +194,10 @@ public class Experiments {
         // Calculate average decision time in milliseconds
         double maxAverageTime = 0;
         double minAverageTime = 0;
-
         if (maxMoves > 0) {
             maxAverageTime = (maxTotalTime / 1000000.0) / maxMoves;
         }
-
+            
         if (minMoves > 0) {
             minAverageTime = (minTotalTime / 1000000.0) / minMoves;
         }
