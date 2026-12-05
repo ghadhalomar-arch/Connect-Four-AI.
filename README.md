@@ -57,7 +57,7 @@ The project aims to:
 2. Represent game states using a two-dimensional board.
 3. Implement Minimax with Alpha–Beta Pruning.
 4. Implement Monte Carlo Tree Search.
-5. Support Human vs AI and AI vs AI gameplay.
+5. Support Human vs Human and Human vs AI and AI vs AI gameplay.
 6. Evaluate different search depths and simulation counts.
 7. Compare AI performance based on execution time and gameplay behavior.
 
@@ -174,6 +174,12 @@ The algorithm consists of four main stages:
 ---
 
 ## 🎮 Game Modes
+
+### Human vs Human
+
+This mode allows two human players to compete against each other.
+
+Both players take turns selecting a column until one player wins or the game ends in a draw.
 
 ### Human vs AI
 
