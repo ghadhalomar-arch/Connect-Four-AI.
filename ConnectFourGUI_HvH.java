@@ -122,17 +122,21 @@ public class ConnectFourGUI_HvH extends JFrame {
 
         } else if (game.isDraw()) {
             title.setText("DRAW!");
+            title.setForeground(Color.WHITE);
 
         } else {
 
-            // Switch players
-            if (currentPlayer == 1) {
-                currentPlayer = 2;
-            } else {
-                currentPlayer = 1;
-            }
+        	// Switch players and update the title
+        	if (currentPlayer == 1) {
+        	    currentPlayer = 2;
+        	    title.setText("Red's Turn");
+        	    title.setForeground(minColor);
+        	} else {
+        	    currentPlayer = 1;
+        	    title.setText("Yellow's Turn");
+        	    title.setForeground(maxColor);
+        	}
 
-            title.setText("CONNECT FOUR");
         }
     }
 }
