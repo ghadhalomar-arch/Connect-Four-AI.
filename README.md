@@ -44,7 +44,7 @@ The system includes Connect Four game mechanics, player interaction, AI agents, 
 | **Development Environment** | Visual Studio Code |
 | **Board Size** | 6 rows × 7 columns |
 | **AI Algorithms** | Alpha–Beta Pruning and MCTS |
-| **Game Modes** | Human vs AI and AI vs AI |
+| **Game Modes** | Human vs Human and Human vs AI and AI vs AI |
 | **Academic Year** | 2026–2027 |
 
 ---
