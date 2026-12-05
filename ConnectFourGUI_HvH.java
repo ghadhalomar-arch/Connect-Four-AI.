@@ -113,10 +113,10 @@ public class ConnectFourGUI_HvH extends JFrame {
         if (game.checkWinner(currentPlayer)) {
 
             if (currentPlayer == 1) {
-                title.setText("MAX WINS!");
+                title.setText("Yellow Wins!");
                 title.setForeground(maxColor);
             } else {
-                title.setText("MIN WINS!");
+                title.setText("Red Wins!");
                 title.setForeground(minColor);
             }
 
