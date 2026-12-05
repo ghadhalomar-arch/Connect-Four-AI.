@@ -421,13 +421,10 @@ The AI experiment routines are available as static methods in `Experiments.java`
 
 Developed by three Computer Science students at **Imam Mohammad Ibn Saud Islamic University**.
 
-| Team Member | Contribution |
-|:--|:--|
-| **Ghada Alomar** | Game Mechanics & Comparative Testing |
-| **Sadeem Al-Nahdi** | Alpha–Beta Pruning |
-| **Aryam Alshehri** | MCTS & Human vs AI |
+- **Ghada Alomar**
+- **Sadeem Al-Nahdi**
+- **Aryam Alshehri**
 
-**Team Leader:** Aryam Alshehri  
 **Course:** CS1360 — Artificial Intelligence  
 **Section:** 372  
 **Course Instructor:** Dr. Hanan Alsouly  
