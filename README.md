@@ -452,7 +452,7 @@ Commercial use, sublicensing, or redistribution for profit is prohibited without
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
 
 ---
 
